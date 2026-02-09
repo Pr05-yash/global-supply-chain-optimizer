@@ -1,0 +1,12 @@
+# Ignore python cache
+_pycache_/
+*.py[cod]
+
+# Ignore the actual dataset (it is too big for GitHub)
+data/raw/*.csv
+data/processed/*.csv
+
+# Ignore environment files
+.env
+venv/
+.streamlit/
